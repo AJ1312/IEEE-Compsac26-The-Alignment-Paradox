@@ -1,0 +1,7 @@
+# Exclude files as requested by user
+gemma_notebook.txt
+llama_notebook.txt
+nrc_validation_results.json
+
+# System files
+.DS_Store
